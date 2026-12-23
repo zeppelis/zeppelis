@@ -1,4 +1,4 @@
-[![zeppeli](https://github.com/user-attachments/assets/a7c4fa11-109d-4134-a5ff-fc31c69d9c21)](https://c.tenor.com/jN1QJCytfrwAAAAC/tenor.gif)
+<img src="https://github.com/user-attachments/assets/823abbb9-fff4-4dd9-8a40-6796ba0ca3f8" />
 
 
     
